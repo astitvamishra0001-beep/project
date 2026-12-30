@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FreshBasket - Online Grocery</title>
+
+</head>
+<body>
+
+<aside>
+  <h1>FreshBasket</h1>
+  <nav>
+    <a href="#shop">Shop</a>
+    <a href="#slots">Delivery slots</a>
+    <a href="#why">Why us</a>
+    <a href="#order">Order</a>
+  </nav>
+</aside>
+
+<main>
+  <section class="banner">
+    <h2>Farm fresh, delivered today</h2>
+    <p><b>Flat 20% off</b> on your <i>first order</i> &#127881;</p>
+  </section>
+
+  <section id="shop">
+    <h2>Today's basket</h2>
+    <div class="item"><div><span class="emoji">&#127822;</span><h3>Apples</h3><p>&#8377;160 per kg</p></div><a class="btn" href="#order">Add</a></div>
+    <div class="item"><div><span class="emoji">&#129365;</span><h3>Carrots</h3><p>&#8377;50 per kg</p></div><a class="btn" href="#order">Add</a></div>
+    <div class="item"><div><span class="emoji">&#129371;</span><h3>Milk</h3><p>&#8377;65 per litre</p></div><a class="btn" href="#order">Add</a></div>
+    <div class="item"><div><span class="emoji">&#127838;</span><h3>Bread</h3><p>&#8377;45 per pack</p></div><a class="btn" href="#order">Add</a></div>
+  </section>
+
+  <section id="slots">
+    <table>
+      <caption>Delivery slots</caption>
+      <tr><th>Day</th><th>Time</th><th>Charge</th></tr>
+      <tr><td rowspan="2">Weekdays</td><td>7 am to 10 am</td><td>Free</td></tr>
+      <tr><td>5 pm to 8 pm</td><td>&#8377;20</td></tr>
+      <tr><td>Weekend</td><td colspan="2">Free all day</td></tr>
+    </table>
+  </section>
+
+  <section id="why">
+    <h2>Why us</h2>
+    <ol>
+      <li>Fresh stock
+        <ul><li>Fruits</li><li>Vegetables</li></ul>
+      </li>
+      <li>Easy returns</li>
+    </ol>
+    <dl><dt><u>Organic</u></dt><dd>Grown without synthetic pesticides.</dd></dl>
+  </section>
+
+  <section id="order">
+    <h2>Order now</h2>
+    <p id="done">Your basket is booked. Thank you!</p>
+    <form action="#done" method="get">
+      <input type="text" placeholder="Your name" required>
+      <input type="email" placeholder="Email" required>
+      <select required>
+        <option value="">Choose an item</option>
+        <option>Apples</option><option>Carrots</option><option>Milk</option><option>Bread</option>
+      </select>
+      <input type="number" min="1" placeholder="Quantity" required>
+      <button class="btn" type="submit">Confirm order</button>
+    </form>
+  </section>
+
+  <footer>&copy; 2026 FreshBasket. Made by Friend's Name</footer>
+</main>
+
+</body>
+</html>

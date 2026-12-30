@@ -1,0 +1,27 @@
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Georgia, serif; background: #fbfff7; color: #20331f; line-height: 1.6; display: flex; }
+  aside { width: 200px; min-height: 100vh; background: #1e5b32; color: white; padding: 1.5rem; }
+  aside a { display: block; color: white; text-decoration: none; padding: 0.5rem 0; border-bottom: 1px solid #5c9a6e; }
+  aside a:hover { color: #ffe066; }
+  main { flex: 1; padding: 2rem; max-width: 900px; }
+  section { margin-bottom: 2.5rem; }
+  h2 { border-left: 8px solid #e8590c; padding-left: 0.6rem; margin-bottom: 1rem; }
+  .banner { background: #ffe066; border: 3px dashed #e8590c; border-radius: 30px; padding: 2rem; }
+  .item { display: flex; justify-content: space-between; align-items: center; background: white; border-bottom: 2px solid #cfe8c9; padding: 1rem; }
+  .emoji { float: left; font-size: 2.5rem; margin-right: 1rem; }
+  .item div::after { content: ""; display: block; clear: both; }
+  .btn { display: inline-block; background: #e8590c; color: white; border: 0; border-radius: 30px; padding: 0.5rem 1.2rem; text-decoration: none; cursor: pointer; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { border: 2px solid #1e5b32; padding: 0.5rem; text-align: center; }
+  th, caption { background: #cfe8c9; font-weight: bold; }
+  input, select { display: block; width: 100%; max-width: 400px; padding: 0.6rem; margin-bottom: 0.8rem; }
+  #done { display: none; background: #cfe8c9; padding: 1rem; margin-bottom: 1rem; }
+  #done:target { display: block; }
+
+  @media (max-width: 650px) {
+    body { flex-direction: column; }
+    aside { width: 100%; min-height: 0; }
+    main { padding: 1rem; }
+  }
+</style>
